@@ -8,6 +8,13 @@ Images float on your desktop with no frame or title bar, and transparent pixels 
 see-through, animated GIFs included. Pin them on top of everything, fade them out, or let them
 bounce around your screen.
 
+<p align="center">
+  <img src="assets/demo-desktop.gif" width="640" alt="Dancing cats floating on the desktop with no window frame, being resized and closed">
+</p>
+<p align="center">
+  <img src="assets/demo-youtube.gif" width="640" alt="A dancing baby GIF pinned on top of Chrome while browsing YouTube">
+</p>
+
 ## Download
 
 Grab `FloatView-Windows.exe` from the [Releases page](../../releases/latest). It's a single
